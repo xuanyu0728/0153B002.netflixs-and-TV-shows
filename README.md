@@ -1,4 +1,4 @@
-# 🎬 Netflix Movies and TV Shows 數據探索與趨勢分析
+[netflix_titles.csv](https://github.com/user-attachments/files/35958084/netflix_titles.csv)# 🎬 Netflix Movies and TV Shows 數據探索與趨勢分析
 
 > **專案摘要**：透過 Python 探索 Netflix 平台收錄的 8,807 部電影與電視節目，解析內容類型比例、主要製作國家分布、近年上架趨勢及分級結構。
 
@@ -35,6 +35,7 @@
 | `duration` | String | 總片長（電影以分鐘 `min` 計算，影集以季數 `Seasons` 計算） |
 | `listed_in` | String | 作品所屬的類型標籤（如 Dramas、Comedies、Documentaries） |
 | `description` | String | 作品劇情簡介 |
+[Uploading netflix_titles.csv…]()
 
 ---
 
