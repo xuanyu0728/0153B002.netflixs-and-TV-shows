@@ -35,7 +35,14 @@
 | `duration` | String | 總片長（電影以分鐘 `min` 計算，影集以季數 `Seasons` 計算） |
 | `listed_in` | String | 作品所屬的類型標籤（如 Dramas、Comedies、Documentaries） |
 | `description` | String | 作品劇情簡介 |
-[Uploading netflix_titles.csv…]()
+
+## 🔍 資料預覽 (前 3 筆)
+
+| show_id | type | title | release_year | rating | duration |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| s1 | Movie | Dick Johnson Is Dead | 2020 | PG-13 | 90 min |
+| s2 | TV Show | Blood & Water | 2021 | TV-MA | 2 Seasons |
+| s3 | TV Show | Ganglands | 2021 | TV-MA | 1 Season |
 
 ---
 
