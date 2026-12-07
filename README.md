@@ -2,7 +2,7 @@
 
 > **一句話專案摘要**：透過 Python 探索 Netflix 平台收錄的 8,807 部電影與電視節目，解析內容類型比例、主要製作國家分布、近年上架趨勢及分級結構。
 
-🔗 **專案網站**：(https://github.com/xuanyu0728/0153B002.neflix)  
+🔗 **專案網站**：https://github.com/xuanyu0728/0153B002.neflix  
 📊 **資料來源**：[Netflix Movies and TV Shows (Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows)  
 📂 **分析程式碼**：`generate_charts.py`
 
