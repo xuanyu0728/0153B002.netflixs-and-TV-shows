@@ -36,15 +36,13 @@
 | `listed_in` | String | 作品所屬的類型標籤（如 Dramas、Comedies、Documentaries） |
 | `description` | String | 作品劇情簡介 |
 
-## 🔍 資料預覽（前 5 筆資料）
+## 🔍 資料預覽 (前 3 筆)
 
-| show_id | type | title | director | cast | country | date_added | release_year | rating | duration | listed_in | description |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `s1` | Movie | Dick Johnson Is Dead | Kirsten Johnson | *NaN* | United States | September 25, 2021 | 2020 | PG-13 | 90 min | Documentaries | As her father nears the end of his life, filmmaker Kirsten Johnson stages his death in inventive and comical ways to help them both face the inevitable. |
-| `s2` | TV Show | Blood & Water | *NaN* | Ama Qamata, Khosi Ngema, Gail Mabalane... | South Africa | September 24, 2021 | 2021 | TV-MA | 2 Seasons | International TV Shows, TV Dramas, TV Mysteries | After crossing paths at a party, a Cape Town teen sets out to prove whether a private-school swimming star is her sister who was abducted at birth. |
-| `s3` | TV Show | Ganglands | Julien Leclercq | Sami Bouajila, Tracy Gotoas, Samuel Jouy... | *NaN* | September 24, 2021 | 2021 | TV-MA | 1 Season | Crime TV Shows, International TV Shows, TV Action & Adventure | To protect his family from a powerful drug lord, skilled thief Mehdi and his expert team of robbers are pulled into a violent and deadly turf war. |
-| `s4` | TV Show | Jailbirds New Orleans | *NaN* | *NaN* | *NaN* | September 24, 2021 | 2021 | TV-MA | 1 Season | Docuseries, Reality TV | Feuds, flirtations and toilet talk go down among the incarcerated women at the Orleans Justice Center in New Orleans on this gritty reality series. |
-| `s5` | TV Show | Kota Factory | *NaN* | Mayur More, Jitendra Kumar, Ranjan Raj... | India | September 24, 2021 | 2021 | TV-MA | 2 Seasons | International TV Shows, Romantic TV Shows, TV Comedies | In a city of coaching centers known to train India’s finest collegiate minds, an earnest but unexceptional student and his friends navigate campus life. |
+| show_id | type | title | release_year | rating | duration |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| s1 | Movie | Dick Johnson Is Dead | 2020 | PG-13 | 90 min |
+| s2 | TV Show | Blood & Water | 2021 | TV-MA | 2 Seasons |
+| s3 | TV Show | Ganglands | 2021 | TV-MA | 1 Season |
 
 請謹慎使用程式碼。
 (註：遺失值以斜體 *NaN* 標示，部分過長的演員名單已適度精簡並加上 ... 以維持網頁排版美觀。)
