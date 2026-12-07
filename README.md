@@ -4,7 +4,7 @@
 
 🔗 **專案網站**：[點擊查看 GitHub Pages 線上版](https://你的帳號.github.io/專案名稱/)  
 📊 **資料來源**：[Netflix Movies and TV Shows (Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows)  
-📂 **分析程式碼**：`netflix_eda.ipynb`
+📂 **分析程式碼**：`generate_charts.py`
 
 ---
 
@@ -50,7 +50,7 @@
 ## 4. 關鍵分析結果與圖表 (Key Findings & Visualizations)
 
 ### 🔹 發現一：電影佔比高達 70%，但影集比重逐年攀升
-在全部 8,807 部作品中，**電影（Movie）佔 70%（約 6,131 部）**，**電視節目（TV Show）佔 30%（約 2,676 部）**。雖然電影在總量上仍佔絕對多數，但從近年上架趨勢來看，影集的成長斜率明顯高於電影，顯示平台對長線追劇黏著度的重視。
+在全部 8,807 部作品中，**電影（Movie）佔 70%（6,131 部）**，**電視節目（TV Show）佔 30%（2,676 部）**。雖然電影在總量上仍佔絕對多數，但從近年上架趨勢來看，影集的成長斜率明顯高於電影，顯示平台對長線追劇黏著度的重視。
 
 ![電影與電視節目比例圖](./image/type_distribution.png)
 *圖 1：Netflix 平台電影與電視節目數量及佔比分布*
@@ -83,6 +83,11 @@
   * **跨平台比較**：結合 Kaggle 上的 Amazon Prime Video、Disney+ 與 Hulu 資料集，比較四大串流平台的內容定位差異。
 
 ---
+
+## 🛠️ 使用技術與環境 (Tech Stack)
+* **程式語言**：Python 3.x
+* **資料處理**：Pandas, NumPy
+* **資料視覺化**：Matplotlib, Seaborn
 
 ## 🛠️ 使用技術與環境 (Tech Stack)
 * **程式語言**：Python 3.x
