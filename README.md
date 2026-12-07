@@ -4,7 +4,7 @@
 
 🔗 **專案網站**：https://github.com/xuanyu0728/0153B002.netflix  
 📊 **資料來源**：[Netflix Movies and TV Shows (Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows)  
-📂 **分析程式碼**：`generate_charts.py`
+
 
 ---
 
