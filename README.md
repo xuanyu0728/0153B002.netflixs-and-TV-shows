@@ -1,3 +1,7 @@
+<img width="4151" height="1602" alt="country_rating" src="https://github.com/user-attachments/assets/a3de4efc-a2f2-4b8c-ae8a-b51cd4023963" />
+<img width="2952" height="1452" alt="yearly_growth" src="https://github.com/user-attachments/assets/982f9c1c-f96b-4015-9992-37993a3d6518" />
+<img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/ba79bd87-1e4a-4c7b-89f4-4ed111e61360" />
+<img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/4ee1d139-e7e1-47d7-a1f8-fb24e2f0e404" />
 # 🎬 Netflix Movies and TV Shows 數據探索與趨勢分析
 
 > **一句話專案摘要**：透過 Python 探索 Netflix 平台收錄的 8,807 部電影與電視節目，解析內容類型比例、主要製作國家分布、近年上架趨勢及分級結構。
