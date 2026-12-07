@@ -1,7 +1,3 @@
-<img width="4151" height="1602" alt="country_rating" src="https://github.com/user-attachments/assets/a3de4efc-a2f2-4b8c-ae8a-b51cd4023963" />
-<img width="2952" height="1452" alt="yearly_growth" src="https://github.com/user-attachments/assets/982f9c1c-f96b-4015-9992-37993a3d6518" />
-<img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/ba79bd87-1e4a-4c7b-89f4-4ed111e61360" />
-<img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/4ee1d139-e7e1-47d7-a1f8-fb24e2f0e404" />
 # 🎬 Netflix Movies and TV Shows 數據探索與趨勢分析
 
 > **一句話專案摘要**：透過 Python 探索 Netflix 平台收錄的 8,807 部電影與電視節目，解析內容類型比例、主要製作國家分布、近年上架趨勢及分級結構。
@@ -58,7 +54,7 @@
 
 ![電影與電視節目比例圖](./image/type_distribution.png)
 *圖 1：Netflix 平台電影與電視節目數量及佔比分布*
-
+<img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/eef48c1d-9132-47c2-ac20-2aaba6e250a0" />
 ---
 
 ### 🔹 發現二：2016 年起片庫進入爆發期，2019 年達到新增高峰
@@ -66,7 +62,7 @@
 
 ![歷年上架數量趨勢圖](./image/yearly_growth.png)
 *圖 2：2008 至 2021 年 Netflix 每年新增作品數量趨勢*
-
+<img width="2952" height="1452" alt="yearly_growth" src="https://github.com/user-attachments/assets/d5a390f8-e973-4219-9d43-cc1a60e900e7" />
 ---
 
 ### 🔹 發現三：美國與印度為前兩大內容來源，分級以成人向（TV-MA）為主
@@ -75,7 +71,7 @@
 
 ![主要製作國家與分級分布圖](./image/country_rating.png)
 *圖 3：前十大內容製作國家與年齡分級分布統計*
-
+<img width="4151" height="1602" alt="country_rating" src="https://github.com/user-attachments/assets/24245183-dc97-4883-9e08-8054bed14481" />
 ---
 
 ## 5. 結論與未來展望 (Conclusion & Future Work)
