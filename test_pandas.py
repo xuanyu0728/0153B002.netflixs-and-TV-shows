@@ -25,10 +25,10 @@ df['director'] = df['director'].fillna('Unknown')
 df['cast'] = df['cast'].fillna('Unknown')
 df['country'] = df['country'].fillna('Unknown')
 
-# 2. 時間格式轉換
+# 2. 時間格式轉換（加上 .astype('Int64') 去除小數點）
 df['date_added'] = pd.to_datetime(df['date_added'].str.strip(), errors='coerce')
-df['year_added'] = df['date_added'].dt.year
-df['month_added'] = df['date_added'].dt.month
+df['year_added'] = df['date_added'].dt.year.astype('Int64')
+df['month_added'] = df['date_added'].dt.month.astype('Int64')
 
 # 3. 欄位拆分與展開 (建立分析用的副本，避免影響主 Dataframe 結構)
 # 展開國家
@@ -41,20 +41,18 @@ df_genre = df.copy()
 df_genre['listed_in'] = df_genre['listed_in'].str.split(', ')
 df_genre = df_genre.explode('listed_in')
 
-# 4. 片長數值化
+# 4. 片長數值化（加上 .astype('Int64') 去除小數點）
 def extract_duration(row):
     val = row['duration']
     if pd.isna(val):
         return np.nan
-
-    # 提取數字
     num = int(val.split(' ')[0])
     return num
 
-df['duration_num'] = df.apply(extract_duration, axis=1)
+df['Duration (Min / Seasons)'] = df.apply(extract_duration, axis=1).astype('Int64')
 
 # 檢查清理後的資料與新特徵
-display(df[['title', 'type', 'date_added', 'year_added', 'month_added', 'duration_num']].head())
+display(df[['title', 'type', 'date_added', 'year_added', 'month_added', 'Duration (Min / Seasons)']].head(3))
 print("\n--- 欄位資訊 ---")
 df.info()
 
