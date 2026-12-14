@@ -123,6 +123,76 @@
 ---
 
 ## 5. 結論與未來展望 (Conclusion & Future Work)
+# 🎬 Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
+
+本專案使用 Python 與 Pandas 對 Netflix 影視資料庫（`netflix_titles.csv`）進行資料清理、特徵工程、視覺化探索，並透過 **TF-IDF** 與 **餘弦相似度（Cosine Similarity）** 建立一個「內容導向推薦系統（Content-Based Recommendation System）」。
+
+---
+
+## 📌 核心功能：內容相似度推薦系統
+
+透過分析每部影片的**類型標籤（`listed_in`）**與**劇情簡介（`description`）**，系統能自動找出與指定作品最相似的前 3 部電影或影集。
+
+### 運作原理
+1. **文字特徵合併**：將 `listed_in` 與 `description` 欄位串接成單一文本特徵（`content`），並處理缺失值。
+2. **TF-IDF 向量化**：使用 `scikit-learn` 的 `TfidfVectorizer(stop_words='english')` 過濾英文停用字，將文字轉換為數值特徵矩陣。
+3. **計算餘弦相似度**：透過 `linear_kernel` 計算所有作品兩兩之間的相似度分數。
+4. **Top-3 相似推薦**：輸入任一作品名稱，排除自身後依照相似度由高到低排序，回傳最相近的前 3 部推薦片單。
+
+### 使用範例
+
+```python
+# 輸入 "Blood & Water" 取得最相似的前 3 部推薦作品
+print(recommend('Blood & Water'))
+```
+
+**輸出結果範例：**
+
+| Index | title | type | listed_in |
+| :--- | :--- | :--- | :--- |
+| **108** | Dive Club | TV Show | Kids' TV, TV Dramas, Teen TV Shows |
+| **4271** | Lion Pride | TV Show | International TV Shows, Romantic TV Shows, TV Dramas |
+| **4022** | More to Say | TV Show | International TV Shows, TV Dramas, TV Mysteries |
+
+---
+
+## 🛠️ 使用技術與套件 (Tech Stack)
+
+* **資料處理與分析**：`pandas`, `numpy`
+* **機器學習與文字探勘**：`scikit-learn` (`TfidfVectorizer`, `linear_kernel`)
+* **資料視覺化**：`matplotlib`, `seaborn`
+* **開發環境**：Google Colab / Jupyter Notebook
+
+---
+
+## 📂 專案結構與分析流程
+
+1. **資料清理與特徵工程 (Data Cleaning & Feature Engineering)**
+   * 填補 `director`、`cast`、`country` 缺失值為 `Unknown`。
+   * 解析 `date_added` 並提取上架年份（`year_added`）與月份（`month_added`）。
+   * 拆分並展開（`explode`）多值欄位（國家與類型）。
+   * 提取電影分鐘數與影集季數為純整數特徵 `Duration (Min / Seasons)`。
+2. **資料視覺化 (Data Visualization)**
+   * 電影與影集上架月份趨勢圖
+   * Netflix 最熱門前 10 大影片類型排行
+   * 電影時長（分鐘）與影集季數分佈圖
+3. **內容相似度推薦系統 (Content-Based Recommender)**
+   * 結合類型與劇情描述計算文本相似度，提供精準的 Top-3 相似作品推薦。
+
+---
+
+## 🚀 如何執行
+
+1. 下載本專案的 `test_pandas.ipynb` 與資料集 `netflix_titles.csv`。
+2. 在 Google Colab 或本地 Jupyter 環境中開啟 `test_pandas.ipynb`。
+3. 安裝必要套件（若尚未安裝）：
+   ```bash
+   pip install pandas numpy scikit-learn matplotlib seaborn
+   ```
+4. 確保 `netflix_titles.csv` 位於執行目錄下，依序執行儲存格即可。
+
+
+
 * **核心結論**：
   * **內容結構**：Netflix 以電影為數量基底（70%），並搭配單季迷你影集與原創劇集作為留存主力。
   * **受眾與市場**：內容高度集中於美、印兩大英語／寶萊塢影視重鎮，且超過六成作品屬於 `TV-MA` 與 `TV-14` 的成熟向題材。
