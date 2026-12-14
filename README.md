@@ -89,8 +89,7 @@
 ---
 | 1. 電影與影集上架月份分布 | 2. 最熱門前 10 大影片類型 |
 | :---: | :---: |
-| <img width="3000" height="1800" alt="01_content_additions_by_month" src="https://github.com/user-attachments/assets/5efc1641-f4be-4d99-8778-7313b4d7b8de" />
-| <img width="2400" height="1800" alt="02_top_10_genres" src="https://github.com/user-attachments/assets/00236e10-5abd-4794-bb01-518f0764aeb4" /> |
+| <img width="3000" height="1800" alt="01_content_additions_by_month" src="https://github.com/user-attachments/assets/5efc1641-f4be-4d99-8778-7313b4d7b8de" />|<img width="2400" height="1800" alt="02_top_10_genres" src="https://github.com/user-attachments/assets/00236e10-5abd-4794-bb01-518f0764aeb4" /> |
 
 | 3. 電影片長（分鐘）分布 | 4. 影集季數分布 |
 | :---: | :---: |
