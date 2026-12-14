@@ -69,13 +69,14 @@
 | `rating`（年齡分級） | 4 筆 | 填補為 `"Not Rated"` |
 
 ### ⏱️ 片長數值化轉換結果預覽
-| title | type | date_added | year_added | month_added | duration_num |
-| :--- | :--- | :--- | :---: | :---: | :---: |
-| Dick Johnson Is Dead | Movie | 2021-09-25 | 2021 | 9 | 90 |
-| Blood & Water | TV Show | 2021-09-24 | 2021 | 9 | 2 |
-| Ganglands | TV Show | 2021-09-24 | 2021 | 9 | 1 |
-| Jailbirds New Orleans | TV Show | 2021-09-24 | 2021 | 9 | 1 |
-| Kota Factory | TV Show | 2021-09-24 | 2021 | 9 | 2 |
+## ⏱️ 片長數值化轉換結果預覽
+| Title | Type | Date Added | Year Added | Month Added | Duration (Min / Seasons) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Dick Johnson Is Dead | Movie | 2021-09-25 | 2021 | 9 | **90** (min) |
+| Blood & Water | TV Show | 2021-09-24 | 2021 | 9 | **2** (Seasons) |
+| Ganglands | TV Show | 2021-09-24 | 2021 | 9 | **1** (Season) |
+| Jailbirds New Orleans | TV Show | 2021-09-24 | 2021 | 9 | **1** (Season) |
+| Kota Factory | TV Show | 2021-09-24 | 2021 | 9 | **2** (Seasons) |
 
 * **近五年（2017–2021）每年新增作品數量統計**：
 
