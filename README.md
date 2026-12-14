@@ -68,6 +68,7 @@
 | `date_added`（上架日期） | 10 筆 | 刪除該列，確保年份趨勢統計準確 |
 | `rating`（年齡分級） | 4 筆 | 填補為 `"Not Rated"` |
 
+### ⏱️ 片長數值化轉換結果預覽
 | title | type | date_added | year_added | month_added | duration_num |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | Dick Johnson Is Dead | Movie | 2021-09-25 | 2021 | 9 | 90 |
