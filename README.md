@@ -53,7 +53,7 @@
 2. **時間格式轉換**：將字串格式的 `date_added` 轉換為標準 `datetime` 型別，並萃取出 `year_added`（上架年份）與 `month_added`（上架月份）以觀察平台引進節奏。
 3. **多值欄位拆分**：針對包含多個國家的 `country` 欄位與多重標籤的 `listed_in` 欄位，進行字串分割（`split`）與展開（`explode`），以精準統計各國與各類型的實際產量。
 4. **片長數值化**：將 `duration` 依照 `Movie`（提取分鐘數）與 `TV Show`（提取季數）分開轉換為整數型態，進行分布統計。
-### 📊 資料健檢與基礎統計摘要 ([test_pandas.py](test_pandas.py)實測結果)
+### 📊 資料健檢與基礎統計摘要 ( [test_pandas.py] (test_pandas.py) 實測結果)
 
 透過 Python `pandas` 對原始資料集進行結構檢視與缺漏值清理後，整理出以下核心數據摘要：
 
