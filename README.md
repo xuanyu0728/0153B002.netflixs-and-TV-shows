@@ -123,12 +123,6 @@
   * **跨平台比較**：結合 Kaggle 上的 Amazon Prime Video、Disney+ 與 Hulu 資料集，比較四大串流平台的內容定位差異。
 
 ---
-
-## 🛠️ 使用技術與環境 (Tech Stack)
-* **程式語言**：Python 3.x
-* **資料處理**：Pandas, NumPy
-* **資料視覺化**：Matplotlib, Seaborn
-
 ## 🛠️ 使用技術與環境 (Tech Stack)
 * **程式語言**：Python 3.x
 * **資料處理**：Pandas, NumPy
