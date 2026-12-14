@@ -87,6 +87,8 @@
 | **2020** | 1,879 部 | 受疫情影響略微趨緩，仍維持高檔 |
 | **2021** | 1,498 部 | 資料收錄至 2021 年 9 月止 |
 ---
+<img width="4753" height="3554" alt="netflix_analysis" src="https://github.com/user-attachments/assets/ea6f648c-2fef-4470-bff3-b3acf16c96da" />
+
 ### 1. 電影與影集上架月份分布
 ![Netflix Content Additions by Month](./images/monthly_additions.png)
 
