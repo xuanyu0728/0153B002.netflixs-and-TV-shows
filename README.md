@@ -87,7 +87,17 @@
 | **2020** | 1,879 部 | 受疫情影響略微趨緩，仍維持高檔 |
 | **2021** | 1,498 部 | 資料收錄至 2021 年 9 月止 |
 ---
+### 1. 電影與影集上架月份分布
+![Netflix Content Additions by Month](./images/monthly_additions.png)
 
+### 2. 最熱門前 10 大影片類型
+![Top 10 Genres on Netflix](./images/top_10_genres.png)
+
+### 3. 電影片長（分鐘）分布
+![Distribution of Movie Durations](./images/movie_durations.png)
+
+### 4. 影集季數分布
+![Distribution of TV Show Seasons](./images/tv_seasons.png)
 ## 4. 關鍵分析結果與圖表 (Key Findings & Visualizations)
 
 ### 🔹 發現一：電影佔比高達 70%，但影集比重逐年攀升
