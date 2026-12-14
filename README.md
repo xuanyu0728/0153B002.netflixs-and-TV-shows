@@ -53,6 +53,51 @@
 2. **時間格式轉換**：將字串格式的 `date_added` 轉換為標準 `datetime` 型別，並萃取出 `year_added`（上架年份）與 `month_added`（上架月份）以觀察平台引進節奏。
 3. **多值欄位拆分**：針對包含多個國家的 `country` 欄位與多重標籤的 `listed_in` 欄位，進行字串分割（`split`）與展開（`explode`），以精準統計各國與各類型的實際產量。
 4. **片長數值化**：將 `duration` 依照 `Movie`（提取分鐘數）與 `TV Show`（提取季數）分開轉換為整數型態，進行分布統計。
+```python
+import pandas as pd
+import numpy as np
+
+# 讀取資料
+df = pd.read_csv('/content/netflix_titles.csv')
+
+# 1. 遺失值處理
+df['director'] = df['director'].fillna('Unknown')
+df['cast'] = df['cast'].fillna('Unknown')
+df['country'] = df['country'].fillna('Unknown')
+
+# 2. 時間格式轉換
+df['date_added'] = pd.to_datetime(df['date_added'].str.strip(), errors='coerce')
+df['year_added'] = df['date_added'].dt.year
+df['month_added'] = df['date_added'].dt.month
+
+# 3. 欄位拆分與展開 (建立分析用的副本，避免影響主 Dataframe 結構)
+# 展開國家
+df_country = df.copy()
+df_country['country'] = df_country['country'].str.split(', ')
+df_country = df_country.explode('country')
+
+# 展開類型
+df_genre = df.copy()
+df_genre['listed_in'] = df_genre['listed_in'].str.split(', ')
+df_genre = df_genre.explode('listed_in')
+
+# 4. 片長數值化
+def extract_duration(row):
+    val = row['duration']
+    if pd.isna(val):
+        return np.nan
+    
+    # 提取數字
+    num = int(val.split(' ')[0])
+    return num
+
+df['duration_num'] = df.apply(extract_duration, axis=1)
+
+# 檢查清理後的資料與新特徵
+display(df[['title', 'type', 'date_added', 'year_added', 'month_added', 'duration_num']].head())
+print("\n--- 欄位資訊 ---")
+df.info()
+
 
 ---
 
