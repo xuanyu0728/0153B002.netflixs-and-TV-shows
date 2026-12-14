@@ -48,7 +48,7 @@
 ---
 
 ## 3. 資料前處理與分析方法 (Methodology)
-使用 [Python](test_pandas.py) `pandas` 進行資料清理與特徵工程，並以 `matplotlib` 與 `seaborn` 繪製視覺化圖表：
+使用 Python `pandas` 進行資料清理與特徵工程，並以 `matplotlib` 與 `seaborn` 繪製視覺化圖表：
 1. **遺失值處理**：針對 `director`（約 30% 缺失）、`cast`（約 9% 缺失）與 `country` 欄位中的空值填補為 `"Unknown"`，避免刪除大量有效片單紀錄。
 2. **時間格式轉換**：將字串格式的 `date_added` 轉換為標準 `datetime` 型別，並萃取出 `year_added`（上架年份）與 `month_added`（上架月份）以觀察平台引進節奏。
 3. **多值欄位拆分**：針對包含多個國家的 `country` 欄位與多重標籤的 `listed_in` 欄位，進行字串分割（`split`）與展開（`explode`），以精準統計各國與各類型的實際產量。
@@ -77,6 +77,9 @@
 | **2019** | **2,016 部** | **歷年上架數量最高峰** |
 | **2020** | 1,879 部 | 受疫情影響略微趨緩，仍維持高檔 |
 | **2021** | 1,498 部 | 資料收錄至 2021 年 9 月止 |
+
+![作品類型數量統計](./image/test_type_chart.png)
+![最近5年新增作品數](./image/test_yearly_chart.png)
 ---
 
 ## 4. 關鍵分析結果與圖表 (Key Findings & Visualizations)
