@@ -24,7 +24,7 @@ This dataset (`netflix_titles.csv`) comes from [Kaggle](https://www.kaggle.com/d
 In this dataset, **Movies account for 70% (6,131 titles)** while **TV Shows account for 30% (2,676 titles)**. Movies still make up the majority, though TV shows have grown rapidly in recent years.
 
 ### Figure 2. Annual Content Additions (2008–2021)
-![Annual Growth](images/annual_growth.png)
+![Annual Growth](images/yearly_growth.png)
 
 Netflix experienced rapid global expansion starting in 2016 and reached a peak of **2,016 new titles in 2019**.
 
