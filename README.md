@@ -1,5 +1,3 @@
-# Netflix Movies and TV Shows Data Exploration and Trend Analysis
-
 # How Has Netflix's Content Library Grown and Changed?
 
 ## About Me
