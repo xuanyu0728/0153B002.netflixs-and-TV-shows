@@ -139,6 +139,7 @@ display(df.head(3))
 display(Image(filename='/content/type_distribution.png'))
 ```
 這段程式碼會將儲存在 /content/ 路徑下的圖片（例如影片類型分佈圖）直接顯示在 notebook 裡。
+
 ---
 ## 5. 結論與未來展望 (Conclusion & Future Work)
 #  Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
