@@ -121,7 +121,14 @@
 *圖 3：前十大內容製作國家與年齡分級分布統計*
 ![country_rating](images/country_rating.png)
 ---
+## 我可以解釋的程式碼
 
+### 1. 讀取 CSV 文件
+
+```python
+df = pd.read_csv('/content/netflix_titles.csv')
+
+---
 ## 5. 結論與未來展望 (Conclusion & Future Work)
 #  Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
 
