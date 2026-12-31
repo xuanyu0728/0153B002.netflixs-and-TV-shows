@@ -149,3 +149,20 @@ display(Image(filename='/content/type_distribution.png'))
 我學會如何讀取 CSV 檔案、檢視資料表前幾筆內容、在 notebook 中載入圖片、組織 GitHub 儲存庫以及用自己的語言解釋 Python 程式碼。
 
 ---
+## 8.筆記本
+
+[開啟 Jupyter Notebook](notebook/netflixs%20and%20TV%20shows.ipynb)
+
+## 9.我的 Colab 筆記本
+
+提交的筆記本可在此處查看：
+
+[打開我的 Jupyter Notebook]((https://colab.research.google.com/drive/1Kbo_An8AP_ojXG9UUNtYFNnxQ9iTSY2-#scrollTo=6sRZGO-zRbv5))
+
+> 請確保 Google 雲端硬碟共用設定設為 *「擁有連結的任何人 → 檢視者」*，以便您的老師可以開啟筆記本。
+
+## 10.專案示範影片
+
+提交的學生程式碼倉庫還應包含一段示範專案的筆記型電腦螢幕錄製影片（MP4 格式）。影片中，請簡單展示 GitHub 的 README 文件，開啟/執行 notebook，解釋圖中的兩張圖，並至少解釋一個程式碼區塊。
+
+範例檔名：`video/project_demo.mp4`
