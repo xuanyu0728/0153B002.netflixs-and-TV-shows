@@ -88,19 +88,18 @@
 | **2020** | 1,879 部 | 受疫情影響略微趨緩，仍維持高檔 |
 | **2021** | 1,498 部 | 資料收錄至 2021 年 9 月止 |
 ---
-| 1. 電影與影集上架月份分布 | 2. 最熱門前 10 大影片類型 |
-| :---: | :---: |
-| <img width="3000" height="1800" alt="01_content_additions_by_month" src="https://github.com/user-attachments/assets/5efc1641-f4be-4d99-8778-7313b4d7b8de" />|<img width="2400" height="1800" alt="02_top_10_genres" src="https://github.com/user-attachments/assets/00236e10-5abd-4794-bb01-518f0764aeb4" /> |
 
-| 3. 電影片長（分鐘）分布 | 4. 影集季數分布 |
+| **1. 電影與影集上架月份分佈** | **2. 最熱門的前 10 大影片類型** |
 | :---: | :---: |
-|<img width="2400" height="1800" alt="03_movie_durations_distribution" src="https://github.com/user-attachments/assets/28986f29-1bdb-431c-8cf5-043864ffd80e" />|<img width="2400" height="1800" alt="04_tv_show_seasons_distribution" src="https://github.com/user-attachments/assets/4ffabe54-35af-4617-888c-e47eb0fa234c" />|
+| [![每月新增內容](image/01_monthly_additions.png)](image/01_monthly_additions.png) | [![02_top_10_genres](image/02_top_10_genres.png)](image/02_top_10_genres.png) |
+| **3. 電影影片長（分鐘）分佈** | **4. 影集季數分佈** |
+| [![03_movie_durations_distribution](image/03_movie_durations_distribution.png)](image/03_movie_durations_distribution.png) | [![04_tv_show_seasons_distribution](image/04_tv_show_seasons_distribution.png)](image/04_tv_show_seasons_distribution.png) |
+---
 
 ## 4. 關鍵分析結果與圖表 (Key Findings & Visualizations)
 
 ###  發現一：電影佔比高達 70%，但影集比重逐年攀升
 在全部 8,807 部作品中，**電影（Movie）佔 70%（6,131 部）**，**電視節目（TV Show）佔 30%（2,676 部）**。雖然電影在總量上仍佔絕對多數，但從近年上架趨勢來看，影集的成長斜率明顯高於電影，顯示平台對長線追劇黏著度的重視。
-
 
 *圖 1：Netflix 平台電影與電視節目數量及佔比分布*
 <img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/eef48c1d-9132-47c2-ac20-2aaba6e250a0" />
