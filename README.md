@@ -103,7 +103,11 @@
 在全部 8,807 部作品中，**電影（Movie）佔 70%（6,131 部）**，**電視節目（TV Show）佔 30%（2,676 部）**。雖然電影在總量上仍佔絕對多數，但從近年上架趨勢來看，影集的成長斜率明顯高於電影，顯示平台對長線追劇黏著度的重視。
 
 *圖 1：Netflix 平台電影與電視節目數量及佔比分布*
-<img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/eef48c1d-9132-47c2-ac20-2aaba6e250a0" />
+<details>
+  <summary>點此展開圖 1（電影與影集比例）</summary>
+
+  ![type_distribution](images/type_distribution.png)
+</details>
 ---
 
 ###  發現二：2016 年起片庫進入爆發期，2019 年達到新增高峰
