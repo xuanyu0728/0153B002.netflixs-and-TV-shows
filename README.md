@@ -103,7 +103,6 @@
 
 *圖 1：Netflix 平台電影與電視節目數量及佔比分布*
   ![type_distribution](images/type_distribution.png)
-
 ---
 
 ###  發現二：2016 年起片庫進入爆發期，2019 年達到新增高峰
