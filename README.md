@@ -141,3 +141,11 @@ display(Image(filename='/content/type_distribution.png'))
 這段程式碼會將儲存在 /content/ 路徑下的圖片（例如影片類型分佈圖）直接顯示在 notebook 裡。
 
 ---
+## 我如何使用 GenAI
+我請GenAI 解釋如何使用 pandas 讀取 CSV 檔案以及透過 IPython.display 顯示圖片。然後我檢查了程式碼與圖片路徑，確保我能解釋它的功能。
+
+---
+## 我學到了什麼
+我學會如何讀取 CSV 檔案、檢視資料表前幾筆內容、在 notebook 中載入圖片、組織 GitHub 儲存庫以及用自己的語言解釋 Python 程式碼。
+
+---
