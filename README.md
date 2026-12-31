@@ -1,9 +1,9 @@
-# 🎬 Netflix Movies and TV Shows 數據探索與趨勢分析
+# Netflix Movies and TV Shows 數據探索與趨勢分析
 
 > **專案摘要**：透過 Python 探索 Netflix 平台收錄的 8,807 部電影與電視節目，解析內容類型比例、主要製作國家分布、近年上架趨勢及分級結構。
 
-🔗 **專案網站**：https://github.com/xuanyu0728/0153B002.netflixs-and-TV-shows
-📊 **資料來源**：[Netflix Movies and TV Shows (Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows)  
+ **專案網站**：https://github.com/xuanyu0728/0153B002.netflixs-and-TV-shows
+ **資料來源**：[Netflix Movies and TV Shows (Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows)  
 
 
 
@@ -37,7 +37,7 @@
 | `listed_in` | String | 作品所屬的類型標籤（如 Dramas、Comedies、Documentaries） |
 | `description` | String | 作品劇情簡介 |
 
-## 🔍 資料預覽（前 3 筆資料）
+##  資料預覽（前 3 筆資料）
 
 | show_id | type | title | director | cast | country | date_added | release_year | rating | duration | listed_in | description |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -54,7 +54,7 @@
 2. **時間格式轉換**：將字串格式的 `date_added` 轉換為標準 `datetime` 型別，並萃取出 `year_added`（上架年份）與 `month_added`（上架月份）以觀察平台引進節奏。
 3. **多值欄位拆分**：針對包含多個國家的 `country` 欄位與多重標籤的 `listed_in` 欄位，進行字串分割（`split`）與展開（`explode`），以精準統計各國與各類型的實際產量。
 4. **片長數值化**：將 `duration` 依照 `Movie`（提取分鐘數）與 `TV Show`（提取季數）分開轉換為整數型態，進行分布統計。
-### 📊 資料健檢與基礎統計摘要 ( [test_pandas.py](test_pandas.py) 實測結果)
+###  資料健檢與基礎統計摘要 ( [test_pandas.py](test_pandas.py) 實測結果)
 
 透過 Python `pandas` 對原始資料集進行結構檢視與缺漏值清理後，整理出以下核心數據摘要：
 
@@ -69,7 +69,7 @@
 | `date_added`（上架日期） | 10 筆 | 刪除該列，確保年份趨勢統計準確 |
 | `rating`（年齡分級） | 4 筆 | 填補為 `"Not Rated"` |
 
-## ⏱️ 片長數值化轉換結果預覽
+## 片長數值化轉換結果預覽
 | Title | Type | Date Added | Year Added | Month Added | Duration (Min / Seasons) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Dick Johnson Is Dead | Movie | 2021-09-25 | 2021 | 9 | **90** (min) |
@@ -98,7 +98,7 @@
 
 ## 4. 關鍵分析結果與圖表 (Key Findings & Visualizations)
 
-### 🔹 發現一：電影佔比高達 70%，但影集比重逐年攀升
+###  發現一：電影佔比高達 70%，但影集比重逐年攀升
 在全部 8,807 部作品中，**電影（Movie）佔 70%（6,131 部）**，**電視節目（TV Show）佔 30%（2,676 部）**。雖然電影在總量上仍佔絕對多數，但從近年上架趨勢來看，影集的成長斜率明顯高於電影，顯示平台對長線追劇黏著度的重視。
 
 
@@ -106,14 +106,14 @@
 <img width="2352" height="1452" alt="type_distribution" src="https://github.com/user-attachments/assets/eef48c1d-9132-47c2-ac20-2aaba6e250a0" />
 ---
 
-### 🔹 發現二：2016 年起片庫進入爆發期，2019 年達到新增高峰
+###  發現二：2016 年起片庫進入爆發期，2019 年達到新增高峰
 觀察 `date_added` 分布，Netflix 在 2015 年以前每年新增作品僅數十至百餘部；自 **2016 年**啟動全球化擴張後，每年上架數量大幅躍升（2016–2020 年間每年均新增超過 1,000 至 2,000 部以上作品），而超過 **80% 的片庫（7,093 部）** 都是 2011 年後發行的近代作品。
 
 *圖 2：2008 至 2021 年 Netflix 每年新增作品數量趨勢*
 <img width="2952" height="1452" alt="yearly_growth" src="https://github.com/user-attachments/assets/d5a390f8-e973-4219-9d43-cc1a60e900e7" />
 ---
 
-### 🔹 發現三：美國與印度為前兩大內容來源，分級以成人向（TV-MA）為主
+###  發現三：美國與印度為前兩大內容來源，分級以成人向（TV-MA）為主
 * **國家分布**：**美國（約 32%）** 穩居最大內容產出國，其次為 **印度（約 11%）** 與英國，反映 Netflix 積極深耕南亞市場的策略。
 * **內容分級**：前兩大分級為 **`TV-MA`（成人觀眾，約 36%）** 與 **`TV-14`（14 歲以上，約 25%）**，兩者合計超過六成，顯示平台主力受眾鎖定在青少年與成年族群；影集長度則以 **1 季（佔整體作品 20%）** 為大宗。
 
@@ -123,13 +123,13 @@
 ---
 
 ## 5. 結論與未來展望 (Conclusion & Future Work)
-# 🎬 Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
+#  Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
 
 本專案使用 Python 與 Pandas 對 Netflix 影視資料庫（`netflix_titles.csv`）進行資料清理、特徵工程、視覺化探索，並透過 **TF-IDF** 與 **餘弦相似度（Cosine Similarity）** 建立一個「內容導向推薦系統（Content-Based Recommendation System）」。
 
 ---
 
-## 📌 核心功能：內容相似度推薦系統
+##  核心功能：內容相似度推薦系統
 
 透過分析每部影片的**類型標籤（`listed_in`）**與**劇情簡介（`description`）**，系統能自動找出與指定作品最相似的前 3 部電影或影集。
 
@@ -165,7 +165,7 @@ print(recommend('Blood & Water'))
 
 ---
 
-## 📂 專案結構與分析流程
+## 專案結構與分析流程
 
 1. **資料清理與特徵工程 (Data Cleaning & Feature Engineering)**
    * 填補 `director`、`cast`、`country` 缺失值為 `Unknown`。
@@ -181,7 +181,7 @@ print(recommend('Blood & Water'))
 
 ---
 
-## 🚀 如何執行
+##  如何執行
 
 1. 下載本專案的 `test_pandas.ipynb` 與資料集 `netflix_titles.csv`。
 2. 在 Google Colab 或本地 Jupyter 環境中開啟 `test_pandas.ipynb`。
@@ -201,7 +201,7 @@ print(recommend('Blood & Water'))
   * **跨平台比較**：結合 Kaggle 上的 Amazon Prime Video、Disney+ 與 Hulu 資料集，比較四大串流平台的內容定位差異。
 
 ---
-## 🛠️ 使用技術與環境 (Tech Stack)
+##  使用技術與環境 (Tech Stack)
 * **程式語言**：Python 3.x
 * **資料處理**：Pandas, NumPy
 * **資料視覺化**：Matplotlib, Seaborn
