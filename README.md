@@ -104,7 +104,7 @@
 
 *圖 1：Netflix 平台電影與電視節目數量及佔比分布*
 <details>
-  <summary>點此展開圖 1（電影與影集比例）</summary>
+
 
   ![type_distribution](images/type_distribution.png)
 </details>
