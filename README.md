@@ -152,5 +152,6 @@ display(Image(filename='/content/type_distribution.png'))
 
 ## 9.我的 Colab 筆記本
 提交的筆記本可在此處查看：
+
 [打開我的 Jupyter Notebook](https://colab.research.google.com/drive/1Kbo_An8AP_ojXG9UUNtYFNnxQ9iTSY2-#scrollTo=6sRZGO-zRbv5)
 
