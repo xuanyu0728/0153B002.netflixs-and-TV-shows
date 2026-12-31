@@ -128,6 +128,17 @@
 ```python
 df = pd.read_csv('/content/netflix_titles.csv')
 ```
+這段程式碼讀取 CSV 檔案並將表格儲存在名為 df 的 pandas DataFrame 中。
+### 3. 顯示分析圖表
+```python
+display(df.head(3))
+```
+此操作會選取資料集的前 3 筆紀錄並顯示出來。
+### 2. 顯示前三筆資料
+```python
+display(Image(filename='/content/type_distribution.png'))
+```
+這段程式碼會將儲存在 /content/ 路徑下的圖片（例如影片類型分佈圖）直接顯示在 notebook 裡。
 ---
 ## 5. 結論與未來展望 (Conclusion & Future Work)
 #  Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
