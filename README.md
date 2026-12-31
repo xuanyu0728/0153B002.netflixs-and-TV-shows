@@ -129,12 +129,12 @@
 df = pd.read_csv('/content/netflix_titles.csv')
 ```
 這段程式碼讀取 CSV 檔案並將表格儲存在名為 df 的 pandas DataFrame 中。
-### 3. 顯示分析圖表
+### 2. 顯示前三筆資料
 ```python
 display(df.head(3))
 ```
 此操作會選取資料集的前 3 筆紀錄並顯示出來。
-### 2. 顯示前三筆資料
+### 3. 顯示分析圖表
 ```python
 display(Image(filename='/content/type_distribution.png'))
 ```
