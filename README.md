@@ -89,11 +89,24 @@
 | **2021** | 1,498 部 | 資料收錄至 2021 年 9 月止 |
 ---
 
-| **1. 電影與影集上架月份分佈** | **2. 最熱門的前 10 大影片類型** |
-| :---: | :---: |
-| [![每月新增內容](image/01_monthly_additions.png)](image/01_monthly_additions.png) | [![02_top_10_genres](image/02_top_10_genres.png)](image/02_top_10_genres.png) |
-| **3. 電影影片長（分鐘）分佈** | **4. 影集季數分佈** |
-| [![03_movie_durations_distribution](image/03_movie_durations_distribution.png)](image/03_movie_durations_distribution.png) | [![04_tv_show_seasons_distribution](image/04_tv_show_seasons_distribution.png)](image/04_tv_show_seasons_distribution.png) |
+<table>
+  <tr>
+    <th align="center">1. 電影與影集上架月份分佈</th>
+    <th align="center">2. 最熱門的前 10 大影片類型</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="image/01_monthly_additions.png" target="_blank">
+        <img src="image/01_monthly_additions.png" width="100%" alt="每月新增內容">
+      </a>
+    </td>
+    <td align="center">
+      <a href="image/02_top_10_genres.png" target="_blank">
+        <img src="image/02_top_10_genres.png" width="100%" alt="02_top_10_genres">
+      </a>
+    </td>
+  </tr>
+</table>
 ---
 
 ## 4. 關鍵分析結果與圖表 (Key Findings & Visualizations)
