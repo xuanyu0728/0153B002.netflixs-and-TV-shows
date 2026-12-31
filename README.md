@@ -111,7 +111,7 @@
 觀察 `date_added` 分布，Netflix 在 2015 年以前每年新增作品僅數十至百餘部；自 **2016 年**啟動全球化擴張後，每年上架數量大幅躍升（2016–2020 年間每年均新增超過 1,000 至 2,000 部以上作品），而超過 **80% 的片庫（7,093 部）** 都是 2011 年後發行的近代作品。
 
 *圖 2：2008 至 2021 年 Netflix 每年新增作品數量趨勢*
-<img width="2952" height="1452" alt="yearly_growth" src="https://github.com/user-attachments/assets/d5a390f8-e973-4219-9d43-cc1a60e900e7" />
+![yearly_growth](images/yearly_growth.png)
 ---
 
 ###  發現三：美國與印度為前兩大內容來源，分級以成人向（TV-MA）為主
@@ -120,7 +120,7 @@
 
 
 *圖 3：前十大內容製作國家與年齡分級分布統計*
-<img width="4151" height="1602" alt="country_rating" src="https://github.com/user-attachments/assets/24245183-dc97-4883-9e08-8054bed14481" />
+![country_rating](images/country_rating.png)
 ---
 
 ## 5. 結論與未來展望 (Conclusion & Future Work)
