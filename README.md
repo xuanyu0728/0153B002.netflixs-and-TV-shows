@@ -91,7 +91,7 @@
 ---
 
 | **1. 電影與影集上架月份分布** | **2. 最熱門前 10 大影片類型** |
-| ----- | ----- |
+| :---: | :---: |
 | [![01_content_additions_by_month](images/01_content_additions_by_month.png)](images/01_content_additions_by_month.png) | [![02_top_10_genres](images/02_top_10_genres.png)](images/02_top_10_genres.png) |
 | **3. 電影片長（分鐘）分布** | **4. 影集季數分布** |
 | [![03_movie_durations_distribution](images/03_movie_durations_distribution.png)](images/03_movie_durations_distribution.png) | [![04_tv_show_seasons_distribution](images/04_tv_show_seasons_distribution.png)](images/04_tv_show_seasons_distribution.png) |uanyu0728/0153B002.netflixs-and-TV-shows/blob/main/images/04_tv_show_seasons_distribution.png) |
