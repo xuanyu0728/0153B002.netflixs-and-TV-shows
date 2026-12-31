@@ -127,7 +127,7 @@
 
 ```python
 df = pd.read_csv('/content/netflix_titles.csv')
-ˋˋˋ
+```
 ---
 ## 5. 結論與未來展望 (Conclusion & Future Work)
 #  Netflix 資料分析與內容相似度推薦系統 (Netflix Data Analysis & Recommendation System)
