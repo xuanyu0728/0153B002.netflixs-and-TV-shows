@@ -159,10 +159,3 @@ display(Image(filename='/content/type_distribution.png'))
 
 [打開我的 Jupyter Notebook](https://colab.research.google.com/drive/1Kbo_An8AP_ojXG9UUNtYFNnxQ9iTSY2-#scrollTo=6sRZGO-zRbv5)
 
-
-
-## 10.專案示範影片
-
-提交的學生程式碼倉庫還應包含一段示範專案的筆記型電腦螢幕錄製影片（MP4 格式）。影片中，請簡單展示 GitHub 的 README 文件，開啟/執行 notebook，解釋圖中的兩張圖，並至少解釋一個程式碼區塊。
-
-範例檔名：`video/project_demo.mp4`
