@@ -157,9 +157,9 @@ display(Image(filename='/content/type_distribution.png'))
 
 提交的筆記本可在此處查看：
 
-[打開我的 Jupyter Notebook]((https://colab.research.google.com/drive/1Kbo_An8AP_ojXG9UUNtYFNnxQ9iTSY2-#scrollTo=6sRZGO-zRbv5))
+[打開我的 Jupyter Notebook](https://colab.research.google.com/drive/1Kbo_An8AP_ojXG9UUNtYFNnxQ9iTSY2-#scrollTo=6sRZGO-zRbv5)
 
-> 請確保 Google 雲端硬碟共用設定設為 *「擁有連結的任何人 → 檢視者」*，以便您的老師可以開啟筆記本。
+
 
 ## 10.專案示範影片
 
